@@ -13,5 +13,11 @@ All icons come from http://www.flaticon.com/.
 **transforms**
 Library classes related to linear algebra structures, provided by course lecturers. 
 
+## Software features
+* Wireframe / Solid model selection
+* Z-buffering
+* Camera controlled via mouse + keyboard
+* 3D transformations: Scaling, translation, rotation.
+
 ### Future changes
 Javadocs are missing at the moment. I will try to add them in the future =).
