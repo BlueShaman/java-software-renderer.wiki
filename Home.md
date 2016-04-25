@@ -18,7 +18,7 @@ Library classes related to linear algebra structures, provided by course lecture
 * Z-buffering
 * Controllable camera
 * Controllable 3D transformations: Scaling, translation, rotation.
-* Simple 3D-object manager 
+* Simple 3D object manager 
 
 ### Future changes
 Javadocs are missing at the moment. I will try to add them in the future =).
