@@ -12,3 +12,6 @@ All icons come from http://www.flaticon.com/.
 
 **transforms**
 Library classes related to linear algebra structures, provided by course lecturers. 
+
+### Future changes
+Javadocs are missing at the moment. I will try to add them in the future =).
